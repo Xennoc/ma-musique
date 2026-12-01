@@ -60,6 +60,8 @@ typealias SongMenu = (Song) -> List<MenuAction>
 
 fun folderLabel(folder: String?): String = folder?.trimEnd('/') ?: "Tous les dossiers"
 
+fun titres(n: Int): String = if (n > 1) "$n titres" else "$n titre"
+
 // ---------------------------------------- Titres -------------------------------------------
 
 @Composable
@@ -74,7 +76,7 @@ fun SongsScreen(vm: MusicViewModel, menu: SongMenu, onOpenSettings: () -> Unit) 
     LazyColumn(Modifier.fillMaxSize()) {
         item {
             Column(Modifier.padding(16.dp)) {
-                Text("${songs.size} titres", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(titres(songs.size), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Spacer(Modifier.height(8.dp))
                 PlayButtons(onPlay = { vm.playSongs(songs) }, onShuffle = { vm.playSongs(songs, shuffle = true) })
             }
@@ -131,7 +133,7 @@ fun AlbumsScreen(vm: MusicViewModel, onOpen: (Album) -> Unit, onOpenSettings: ()
         return
     }
     LazyVerticalGrid(
-        columns = GridCells.Adaptive(150.dp),
+        columns = GridCells.Adaptive(140.dp),
         contentPadding = PaddingValues(12.dp),
         horizontalArrangement = Arrangement.spacedBy(12.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
@@ -176,7 +178,7 @@ fun AlbumDetailScreen(vm: MusicViewModel, key: String, menu: SongMenu, onArtist:
                 )
                 val details = listOfNotNull(
                     album.year.takeIf { it > 0 }?.toString(),
-                    "${album.songs.size} titres",
+                    titres(album.songs.size),
                 ).joinToString(" · ")
                 Text(details, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Spacer(Modifier.height(12.dp))
@@ -209,7 +211,7 @@ fun ArtistsScreen(vm: MusicViewModel, onOpen: (Artist) -> Unit, onOpenSettings: 
         items(library.artists, key = { it.name }) { artist ->
             ListRow(
                 title = artist.name,
-                subtitle = "${artist.albums.size} album${if (artist.albums.size > 1) "s" else ""} · ${artist.songs.size} titres",
+                subtitle = "${artist.albums.size} album${if (artist.albums.size > 1) "s" else ""} · ${titres(artist.songs.size)}",
                 onClick = { onOpen(artist) },
                 leading = { Artwork(artist.songs.first(), Modifier.size(48.dp).clip(CircleShape), sizePx = 144, corner = 24.dp) },
             )
@@ -230,7 +232,7 @@ fun ArtistDetailScreen(vm: MusicViewModel, name: String, menu: SongMenu, onAlbum
         item {
             Column(Modifier.padding(16.dp)) {
                 Text(artist.name, style = MaterialTheme.typography.headlineSmall)
-                Text("${artist.songs.size} titres", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(titres(artist.songs.size), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Spacer(Modifier.height(12.dp))
                 PlayButtons(onPlay = { vm.playSongs(artist.songs) }, onShuffle = { vm.playSongs(artist.songs, shuffle = true) })
             }
@@ -281,7 +283,7 @@ fun PlaylistsScreen(vm: MusicViewModel, onOpen: (Long) -> Unit) {
         item {
             ListRow(
                 title = "Favoris",
-                subtitle = "${favorites.size} titres",
+                subtitle = titres(favorites.size),
                 onClick = { onOpen(FAVORITES_ID) },
                 leading = { IconTile(AppIcons.Favorite) },
             )
@@ -289,7 +291,7 @@ fun PlaylistsScreen(vm: MusicViewModel, onOpen: (Long) -> Unit) {
         items(playlists, key = { it.id }) { p ->
             ListRow(
                 title = p.name,
-                subtitle = "${p.songKeys.size} titres",
+                subtitle = titres(p.songKeys.size),
                 onClick = { onOpen(p.id) },
                 leading = { IconTile(AppIcons.QueueMusic) },
             )
@@ -341,7 +343,7 @@ fun PlaylistDetailScreen(vm: MusicViewModel, id: Long, menu: SongMenu, onDeleted
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) {
                         Text(name, style = MaterialTheme.typography.headlineSmall)
-                        Text("${songs.size} titres", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text(titres(songs.size), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                     if (!isFavorites) {
                         OverflowMenu(
@@ -444,7 +446,7 @@ fun SearchScreen(vm: MusicViewModel, menu: SongMenu, onAlbum: (Album) -> Unit, o
                 items(artists, key = { "ar:" + it.name }) { a ->
                     ListRow(
                         title = a.name,
-                        subtitle = "${a.songs.size} titres",
+                        subtitle = titres(a.songs.size),
                         onClick = { onArtist(a) },
                         leading = { Artwork(a.songs.first(), Modifier.size(44.dp), sizePx = 144, corner = 22.dp) },
                     )

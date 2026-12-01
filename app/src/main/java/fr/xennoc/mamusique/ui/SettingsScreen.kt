@@ -61,7 +61,7 @@ fun SettingsScreen(vm: MusicViewModel) {
             Text("Dossier de musique", style = MaterialTheme.typography.titleSmall)
             Text(folderLabel(folder), style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.primary)
             Text(
-                "${library.songs.size} titres · ${library.albums.size} albums (sous-dossiers compris)",
+                "${titres(library.songs.size)} · ${library.albums.size} album${if (library.albums.size > 1) "s" else ""} (sous-dossiers compris)",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -151,7 +151,7 @@ private fun FolderDialog(vm: MusicViewModel, current: String?, onDismiss: () -> 
                         }
                     }
                     items(list, key = { it.first }) { (path, count) ->
-                        FolderOption(folderLabel(path), "$count titres", path.equals(current, ignoreCase = true)) {
+                        FolderOption(folderLabel(path), titres(count), path.equals(current, ignoreCase = true)) {
                             vm.setFolder(path); onDismiss()
                         }
                     }
