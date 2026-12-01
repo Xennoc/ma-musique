@@ -1,0 +1,3 @@
+Row: 0 _display_name=01.flac, relative_path=Music/MaMusique/Test/
+Row: 1 _display_name=dp.flac, relative_path=Music/MaMusique/Daft/
+Row: 2 _display_name=st.mp3, relative_path=Music/MaMusique/

@@ -1,0 +1,7 @@
+introuvable: text=Actualiser
+tap text=Lecture -> 98 156
+tap text=Albums -> 118 616
+tap text=Artistes -> 200 616
+tap text=Chanson test -> 112 520
+tap content-desc=Réglages -> 292 56
+tap content-desc=Rechercher -> 244 56

@@ -1,0 +1,757 @@
+6709:12-01 22:51:24.558  5809  5809 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+6710-12-01 22:51:24.559  4236  4348 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f4aa_1f3fb/lottie.json
+6711-12-01 22:51:24.559  4236  4348 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f4aa_1f3fb/lottie.json)
+6712-12-01 22:51:24.561  4236  4794 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f4aa_1f3fc/lottie.json
+6713-12-01 22:51:24.561  4236  4794 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f4aa_1f3fc/lottie.json)
+6714:12-01 22:51:24.564  5809  5809 I AndroidRuntime: Using default boot image
+6715:12-01 22:51:24.564  5809  5809 I AndroidRuntime: Leaving lock profiling enabled
+6716-12-01 22:51:24.566  5809  5809 I app_process: Core platform API reporting enabled, enforcing=false
+6717-12-01 22:51:24.566  5809  5809 I app_process: Using CollectorTypeCC GC.
+6718-12-01 22:51:24.570  4236  4794 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459561
+6719-12-01 22:51:24.573  4236  4348 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459560
+6720-12-01 22:51:24.579  4236  4681 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f4aa_1f3fd/lottie.json
+6721-12-01 22:51:24.579  4236  4681 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f4aa_1f3fd/lottie.json)
+6722-12-01 22:51:24.586  4236  4794 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f4aa_1f3fe/lottie.json
+6723-12-01 22:51:24.586  4236  4794 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f4aa_1f3fe/lottie.json)
+6724-12-01 22:51:24.589  4236  4681 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459562
+6725-12-01 22:51:24.599  4236  4794 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459563
+6726-12-01 22:51:24.629  4236  4348 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f4aa_1f3ff/lottie.json
+6727-12-01 22:51:24.629  4236  4348 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f4aa_1f3ff/lottie.json)
+6728-12-01 22:51:24.631  4236  4681 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44f/lottie.json
+6729-12-01 22:51:24.631  4236  4681 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44f/lottie.json)
+6730-12-01 22:51:24.638  4236  4348 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459564
+6731-12-01 22:51:24.641  4236  4681 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459565
+6732-12-01 22:51:24.646  4236  4794 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44f_1f3fb/lottie.json
+6733-12-01 22:51:24.646  4236  4794 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44f_1f3fb/lottie.json)
+6734-12-01 22:51:24.658  4236  4794 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459566
+6735-12-01 22:51:24.678  4236  4348 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44f_1f3fc/lottie.json
+6736-12-01 22:51:24.678  4236  4348 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44f_1f3fc/lottie.json)
+6737-12-01 22:51:24.683  4236  4681 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44f_1f3fd/lottie.json
+6738-12-01 22:51:24.683  4236  4681 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44f_1f3fd/lottie.json)
+6739-12-01 22:51:24.687  4236  4348 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459567
+6740-12-01 22:51:24.691  4236  4681 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459568
+6741-12-01 22:51:24.697  5809  5809 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+6742-12-01 22:51:24.699  4236  4794 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44f_1f3fe/lottie.json
+6743-12-01 22:51:24.699  4236  4794 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44f_1f3fe/lottie.json)
+6744-12-01 22:51:24.703  4236  4348 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44f_1f3ff/lottie.json
+6745-12-01 22:51:24.703  4236  4348 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44f_1f3ff/lottie.json)
+6746-12-01 22:51:24.708  4236  4794 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459569
+6747-12-01 22:51:24.711  5809  5809 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+6748-12-01 22:51:24.711  5809  5809 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+6749-12-01 22:51:24.716  4236  4348 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459570
+6750-12-01 22:51:24.718  5809  5809 W app_process: Unexpected CPU variant for x86: x86_64.
+6751-12-01 22:51:24.718  5809  5809 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+6752-12-01 22:51:24.720  4236  4681 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44d/lottie.json
+6753-12-01 22:51:24.720  4236  4681 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44d/lottie.json)
+6754-12-01 22:51:24.722  5809  5809 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+6755-12-01 22:51:24.724  5809  5809 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+--
+6770:12-01 22:51:24.749  5809  5809 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+6771-12-01 22:51:24.753  4236  4681 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459574
+6772-12-01 22:51:24.747  5809  5809 W main    : type=1400 audit(0.0:48): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+6773-12-01 22:51:24.760  5809  5809 D UiAutomationConnection: Created on user UserHandle{0}
+6774-12-01 22:51:24.760  5809  5809 I UiAutomation: Initialized for user 0 on display 0
+6775-12-01 22:51:24.760  5809  5809 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+6776-12-01 22:51:24.760  4236  4348 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459575
+6777-12-01 22:51:24.762   519  2906 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+6778-12-01 22:51:24.762   519  2906 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+6779-12-01 22:51:24.763  4236  4794 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44d_1f3ff/lottie.json
+6780-12-01 22:51:24.763  4236  4794 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44d_1f3ff/lottie.json)
+6781-12-01 22:51:24.747  5809  5809 W main    : type=1400 audit(0.0:49): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+6782-12-01 22:51:24.766  4236  4681 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44e/lottie.json
+6783-12-01 22:51:24.766  4236  4681 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f44e/lottie.json)
+6784-12-01 22:51:24.747  5809  5809 W main    : type=1400 audit(0.0:50): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+6785-12-01 22:51:24.766   519  2906 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+6786-12-01 22:51:24.767   519   519 D BatterySaverPolicy: accessibility changed to true, updating policy.
+6787-12-01 22:51:24.769  1628  1675 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+6788-12-01 22:51:24.770  5809  5824 V UiAutomation: Init UiAutomation@f780c63[id=1, displayId=0, flags=0]
+6789-12-01 22:51:24.773  1628  1928 I AiAiEcho: Predicting[0]: 
+6790-12-01 22:51:24.773  1628  1928 I AiAiEcho: EchoTargets: 
+6791-12-01 22:51:24.773  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+6792-12-01 22:51:24.773  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+6793-12-01 22:51:24.774  1628  1928 I AiAiEcho: Predicting[0]: 
+6794-12-01 22:51:24.774  1628  1928 I AiAiEcho: EchoTargets: 
+6795-12-01 22:51:24.774  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+6796-12-01 22:51:24.774  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+6797-12-01 22:51:24.779  1732  2436 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+6798-12-01 22:51:24.779  1732  2436 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+6799-12-01 22:51:24.781  1628  1675 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+6800-12-01 22:51:24.782  1660  3105 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+6801-12-01 22:51:24.782  1660  3105 I A       : [Memory] eligibility: StashEligibility{4}
+6802-12-01 22:51:24.782  4236  4681 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459577
+6803-12-01 22:51:24.791  1660  2298 I A       : Unsubscribed to apa or classic variant change.
+6804-12-01 22:51:24.791  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+6805-12-01 22:51:24.792  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+6806-12-01 22:51:24.792  1628  1928 I AiAiEcho: Predicting[0]: 
+6807-12-01 22:51:24.792  1628  1928 I AiAiEcho: EchoTargets: 
+6808-12-01 22:51:24.792  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+6809-12-01 22:51:24.792  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+6810-12-01 22:51:24.793  4236  4794 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459576
+--
+7574:12-01 22:51:25.924  5809  5809 D AndroidRuntime: Shutting down VM
+7575-12-01 22:51:25.927  4236  4681 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f413/lottie.json
+7576-12-01 22:51:25.927  4236  4681 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f413/lottie.json)
+7577-12-01 22:51:25.927   519   519 D BatterySaverPolicy: accessibility changed to false, updating policy.
+7578-12-01 22:51:25.930  4236  4348 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f423/lottie.json
+7579-12-01 22:51:25.930  4236  4348 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f423/lottie.json)
+7580-12-01 22:51:25.930  1732  1732 I A       : Creating pss binder().
+7581-12-01 22:51:25.935  1660  2293 I NgaEntryPointEventSendr: State changed: Disconnected => Connecting
+7582-12-01 22:51:25.935  1660  2293 I NgaEntryPointEventSendr: onServiceConnected
+7583-12-01 22:51:25.935  1732  3120 I A       : Calling beginBinderSession().
+7584-12-01 22:51:25.936  5463  5581 I LSR     : Handling LSR module init in persistent process [CONTEXT service_id=277 ]
+7585-12-01 22:51:25.938   333   360 I netd    : bandwidthSetGlobalAlert(2097152) <0.15ms>
+7586-12-01 22:51:25.940  1732  3120 I A       : beginBinderSession(): calling binder
+7587-12-01 22:51:25.940  4236  4681 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459678
+7588-12-01 22:51:25.941  4236  4348 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459679
+7589-12-01 22:51:25.941  1660  2298 I A       : on opa visibility changed false
+7590-12-01 22:51:25.942  1660  2298 I A       : on opa visibility changed false
+7591-12-01 22:51:25.942  1660  2293 I NgaEntryPointEventSendr: State changed: Connecting => Ready
+7592-12-01 22:51:25.947   519  1722 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+7593-12-01 22:51:25.947  1660  2293 I A       : State changed: IDLE => IDLE by NGA_STATE_CHANGED and N/A with Optional.empty
+7594-12-01 22:51:25.947  1660  2293 I A       : Recognizer choice: (recognizer_type: 1, recognizer_mode: 1, choice_reason: 4)
+7595-12-01 22:51:25.950  1660  2293 I A       : onActiveStateChangeEvent: IDLE => IDLE
+7596-12-01 22:51:25.951   519  1932 D CompatibilityChangeReporter: Compat change id reported: 197654537; UID 10192; state: ENABLED
+7597-12-01 22:51:25.954  5463  5503 I LSR     : No upload requests, reporting should be disabled [CONTEXT service_id=277 ]
+7598-12-01 22:51:25.954  5463  5581 I LSR     : Refreshing periodic location reporting state [CONTEXT service_id=277 ]
+7599-12-01 22:51:25.954  5463  5503 I LSR     : No upload requests, reporting should be disabled [CONTEXT service_id=277 ]
+7600-12-01 22:51:25.954  5463  5504 I LSR     : Reporting should be enabled: false [CONTEXT service_id=277 ]
+7601-12-01 22:51:25.954  5463  5504 I LSR     : Stopping periodic location reporting [CONTEXT service_id=277 ]
+7602-12-01 22:51:25.957  1660  2298 W A       : Routing took 0 ms
+7603-12-01 22:51:25.958  5563  5828 W MagicTether: [MagicTetherInitializer] Invalid account list. [CONTEXT service_id=276 ]
+7604-12-01 22:51:25.959  4236  4794 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f424/lottie.json
+7605-12-01 22:51:25.959  4236  4794 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f424/lottie.json)
+7606-12-01 22:51:25.961  5563  5797 I Google Maps Android API: Validating conditions for requesting maps_core feature. [CONTEXT service_id=71 ]
+7607-12-01 22:51:25.962  5563  5797 I Google Maps Android API: Is maps_core feature installed? 2 [CONTEXT service_id=71 ]
+7608-12-01 22:51:25.962  5563  5797 I Google Maps Android API: cutoffSize=2147483648, internalFreeBytes=5132820480
+7609-12-01 22:51:25.962  5563  5797 I Google Maps Android API: Eligible to request maps_core feature. [CONTEXT service_id=71 ]
+7610-12-01 22:51:25.963  4236  4348 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f425/lottie.json
+7611-12-01 22:51:25.963  4236  4348 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f425/lottie.json)
+7612-12-01 22:51:25.967  5563  5797 I Google Maps Android API: maps_core feature request succeeded. [CONTEXT service_id=71 ]
+7613-12-01 22:51:25.969  4236  4794 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459680
+7614-12-01 22:51:25.972  4236  4681 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f985/lottie.json
+--
+8122:12-01 22:51:26.967  5917  5917 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+8123-12-01 22:51:26.967  5563  5827 I PeopleGalProvider: Method 1 finished successfully.
+8124-12-01 22:51:26.970  4236  4348 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459760
+8125:12-01 22:51:26.971  5917  5917 I AndroidRuntime: Using default boot image
+8126:12-01 22:51:26.971  5917  5917 I AndroidRuntime: Leaving lock profiling enabled
+8127-12-01 22:51:26.973  5917  5917 I app_process: Core platform API reporting enabled, enforcing=false
+8128-12-01 22:51:26.974  5917  5917 I app_process: Using CollectorTypeCC GC.
+8129-12-01 22:51:26.974  4236  4681 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/2699_fe0f/lottie.json
+8130-12-01 22:51:26.974  4236  4681 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/2699_fe0f/lottie.json)
+8131-12-01 22:51:26.978  5563  5699 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+8132-12-01 22:51:26.979  4236  4794 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/270f_fe0f/lottie.json
+8133-12-01 22:51:26.979  4236  4794 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/270f_fe0f/lottie.json)
+8134-12-01 22:51:26.982  5563  5827 I DeletedNullContactsCleanup: Scheduling the service.
+8135-12-01 22:51:26.988  4236  4794 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459762
+8136-12-01 22:51:26.991  4236  4681 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459761
+8137-12-01 22:51:26.992  4236  4348 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/23f0/lottie.json
+8138-12-01 22:51:26.992  4236  4348 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/23f0/lottie.json)
+8139-12-01 22:51:26.995  5563  5827 I BackupAndSyncValidation: Scheduling the service.
+8140-12-01 22:51:26.996  4236  4794 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f6ce_fe0f/lottie.json
+8141-12-01 22:51:26.996  4236  4794 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f6ce_fe0f/lottie.json)
+8142-12-01 22:51:27.004  4236  4348 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459763
+8143-12-01 22:51:27.005  4236  4794 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459764
+8144-12-01 22:51:27.007  4236  4681 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f514/lottie.json
+8145-12-01 22:51:27.007  4236  4681 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f514/lottie.json)
+8146-12-01 22:51:27.010  4236  4794 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f52e/lottie.json
+8147-12-01 22:51:27.010  4236  4794 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f52e/lottie.json)
+8148-12-01 22:51:27.017  4236  4681 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459765
+8149-12-01 22:51:27.019  4236  4348 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/2648/lottie.json
+8150-12-01 22:51:27.019  4236  4348 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/2648/lottie.json)
+8151-12-01 22:51:27.020  4236  4794 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459766
+8152-12-01 22:51:27.023  4236  4681 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/2649/lottie.json
+8153-12-01 22:51:27.023  4236  4681 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/2649/lottie.json)
+8154-12-01 22:51:27.028  4236  4348 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459767
+8155-12-01 22:51:27.031  4236  4794 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/264a/lottie.json
+8156-12-01 22:51:27.031  4236  4794 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/264a/lottie.json)
+8157-12-01 22:51:27.032  4236  4681 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459768
+8158-12-01 22:51:27.037  1015  5919 D BluetoothPbapUtils: primaryVersionCounter = 0, secondaryVersionCounter=0
+8159-12-01 22:51:27.039  4236  4348 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/264b/lottie.json
+8160-12-01 22:51:27.039  4236  4348 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/264b/lottie.json)
+8161-12-01 22:51:27.040  4236  4794 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459769
+8162-12-01 22:51:27.042  5917  5917 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+8163-12-01 22:51:27.049  4236  4348 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459770
+8164-12-01 22:51:27.050  4236  4681 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/264c/lottie.json
+8165-12-01 22:51:27.050  4236  4681 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/264c/lottie.json)
+8166-12-01 22:51:27.053  5917  5917 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+--
+8197:12-01 22:51:27.096  5917  5917 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+8198-12-01 22:51:27.087  5917  5917 W main    : type=1400 audit(0.0:54): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+8199-12-01 22:51:27.097  4236  4794 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459775
+8200-12-01 22:51:27.101  4236  4681 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/2652/lottie.json
+8201-12-01 22:51:27.101  4236  4681 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/2652/lottie.json)
+8202-12-01 22:51:27.103  5917  5917 D UiAutomationConnection: Created on user UserHandle{0}
+8203-12-01 22:51:27.103  5917  5917 I UiAutomation: Initialized for user 0 on display 0
+8204-12-01 22:51:27.103  5917  5917 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+8205-12-01 22:51:27.091  5917  5917 W main    : type=1400 audit(0.0:55): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+8206-12-01 22:51:27.106  4236  4348 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459776
+8207-12-01 22:51:27.111  4236  4794 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/2653/lottie.json
+8208-12-01 22:51:27.111  4236  4794 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/2653/lottie.json)
+8209-12-01 22:51:27.114  4236  4681 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459777
+8210-12-01 22:51:27.114   519  2774 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+8211-12-01 22:51:27.114   519  2774 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+8212-12-01 22:51:27.120   519  2774 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+8213-12-01 22:51:27.121  4236  4348 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/26ce/lottie.json
+8214-12-01 22:51:27.121  4236  4348 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/26ce/lottie.json)
+8215-12-01 22:51:27.122  5917  5935 V UiAutomation: Init UiAutomation@4bd4135[id=2, displayId=0, flags=0]
+8216-12-01 22:51:27.123   519  2774 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+8217-12-01 22:51:27.123  1628  2568 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+8218-12-01 22:51:27.123  1628  1928 I AiAiEcho: Predicting[0]: 
+8219-12-01 22:51:27.123  1628  1928 I AiAiEcho: EchoTargets: 
+8220-12-01 22:51:27.123  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+8221-12-01 22:51:27.123  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+8222-12-01 22:51:27.123  1628  1928 I AiAiEcho: Predicting[0]: 
+8223-12-01 22:51:27.123  1628  1928 I AiAiEcho: EchoTargets: 
+8224-12-01 22:51:27.123  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+8225-12-01 22:51:27.123  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+8226-12-01 22:51:27.124  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+8227-12-01 22:51:27.124  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+8228-12-01 22:51:27.124   832   832 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+8229-12-01 22:51:27.130  1732  2436 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+8230-12-01 22:51:27.130  1732  2436 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+8231-12-01 22:51:27.132  4236  4794 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459778
+8232-12-01 22:51:27.133  4236  4348 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796165459779
+8233-12-01 22:51:27.134  1660  1724 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+8234-12-01 22:51:27.134  1660  1724 I A       : [Memory] eligibility: StashEligibility{4}
+8235-12-01 22:51:27.135  1660  2293 I A       : Unsubscribed to apa or classic variant change.
+8236-12-01 22:51:27.140  4236  4681 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/2757/lottie.json
+8237-12-01 22:51:27.140  4236  4681 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/2757/lottie.json)
+--
+8601:12-01 22:51:28.149  5917  5917 D AndroidRuntime: Shutting down VM
+8602-12-01 22:51:28.152  1628  2568 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+8603-12-01 22:51:28.152  1628  1928 I AiAiEcho: Predicting[0]: 
+8604-12-01 22:51:28.152  1628  1928 I AiAiEcho: EchoTargets: 
+8605-12-01 22:51:28.152  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+8606-12-01 22:51:28.152  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+8607-12-01 22:51:28.153  1628  1928 I AiAiEcho: Predicting[0]: 
+8608-12-01 22:51:28.153  1628  1928 I AiAiEcho: EchoTargets: 
+8609-12-01 22:51:28.153  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+8610-12-01 22:51:28.153  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+8611-12-01 22:51:28.153  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+8612-12-01 22:51:28.153  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+8613-12-01 22:51:28.154   832   832 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+8614-12-01 22:51:28.156  1732  2436 I A       : NGA enabled in interactor.
+8615-12-01 22:51:28.156  1732  2436 I A       : Nga state changed to NgaStateDetails{state=ENABLED, isSpecialExperience=false}
+8616-12-01 22:51:28.166  1660  1724 I A       : Initializing all components
+8617-12-01 22:51:28.167  1660  1724 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+8618-12-01 22:51:28.167  1660  1724 I A       : [Memory] eligibility: StashEligibility{6}
+8619-12-01 22:51:28.167  1660  2298 I A       : onIsEnabledChanged, isEnabled: false
+8620-12-01 22:51:28.167  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+8621-12-01 22:51:28.172  1660  2293 I A       : on opa visibility changed false
+8622-12-01 22:51:28.172  1660  2293 I A       : on opa visibility changed false
+8623-12-01 22:51:28.172  1660  2293 I A       : State changed: IDLE => IDLE by NGA_STATE_CHANGED and N/A with Optional.empty
+8624-12-01 22:51:28.172  1660  2293 I A       : Recognizer choice: (recognizer_type: 1, recognizer_mode: 1, choice_reason: 4)
+8625-12-01 22:51:28.173  1660  2293 I A       : onActiveStateChangeEvent: IDLE => IDLE
+8626-12-01 22:51:28.173  1660  2293 I A       : #onActiveStateChangeEvent, newState: IDLE, previousState: IDLE.
+8627-12-01 22:51:28.173  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+8628-12-01 22:51:28.173  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+8629-12-01 22:51:28.173  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+8630-12-01 22:51:28.173  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+8631-12-01 22:51:28.173  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+8632-12-01 22:51:28.173  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+8633-12-01 22:51:28.173  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+8634-12-01 22:51:28.173  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+8635-12-01 22:51:28.173  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+8636-12-01 22:51:28.173  1660  2298 I A       : onOpaVisibilityChanged: false
+8637-12-01 22:51:28.173  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+8638-12-01 22:51:28.173  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+8639-12-01 22:51:28.173  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+8640-12-01 22:51:28.173  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+8641-12-01 22:51:28.173  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+--
+9910:12-01 22:51:34.273  6028  6028 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+9911:12-01 22:51:34.278  6028  6028 I AndroidRuntime: Using default boot image
+9912:12-01 22:51:34.278  6028  6028 I AndroidRuntime: Leaving lock profiling enabled
+9913-12-01 22:51:34.280  6028  6028 I app_process: Core platform API reporting enabled, enforcing=false
+9914-12-01 22:51:34.280  6028  6028 I app_process: Using CollectorTypeCC GC.
+9915-12-01 22:51:34.383  6028  6028 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+9916-12-01 22:51:34.392  6028  6028 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+9917-12-01 22:51:34.392  6028  6028 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+9918-12-01 22:51:34.397  6028  6028 W app_process: Unexpected CPU variant for x86: x86_64.
+9919-12-01 22:51:34.397  6028  6028 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+9920-12-01 22:51:34.400  6028  6028 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+9921-12-01 22:51:34.401  6028  6028 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+9922-12-01 22:51:34.411  6028  6028 W main    : type=1400 audit(0.0:58): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+9923-12-01 22:51:34.417  6028  6028 W libc    : Access denied finding property "ro.product.name_for_attestation"
+9924-12-01 22:51:34.421  6028  6028 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+9925-12-01 22:51:34.421  6028  6028 W libc    : Access denied finding property "ro.product.model_for_attestation"
+9926:12-01 22:51:34.422  6028  6028 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+9927-12-01 22:51:34.415  6028  6028 W main    : type=1400 audit(0.0:59): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+9928-12-01 22:51:34.427  6028  6028 D UiAutomationConnection: Created on user UserHandle{0}
+9929-12-01 22:51:34.427  6028  6028 I UiAutomation: Initialized for user 0 on display 0
+9930-12-01 22:51:34.427  6028  6028 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+9931-12-01 22:51:34.419  6028  6028 W main    : type=1400 audit(0.0:60): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+9932-12-01 22:51:34.429   519   590 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+9933-12-01 22:51:34.429   519   590 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+9934-12-01 22:51:34.435   519   590 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+9935-12-01 22:51:34.436  6028  6041 V UiAutomation: Init UiAutomation@9d2147d[id=3, displayId=0, flags=0]
+9936-12-01 22:51:34.436  1628  2568 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+9937-12-01 22:51:34.437  1628  1928 I AiAiEcho: Predicting[0]: 
+9938-12-01 22:51:34.437  1628  1928 I AiAiEcho: EchoTargets: 
+9939-12-01 22:51:34.437  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+9940-12-01 22:51:34.437  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+9941-12-01 22:51:34.438  1628  1928 I AiAiEcho: Predicting[0]: 
+9942-12-01 22:51:34.439  1628  1928 I AiAiEcho: EchoTargets: 
+9943-12-01 22:51:34.439  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+9944-12-01 22:51:34.439  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+9945-12-01 22:51:34.439   519   590 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+9946-12-01 22:51:34.441  1732  2435 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+9947-12-01 22:51:34.442  1732  2435 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+9948-12-01 22:51:34.444  1660  3105 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+9949-12-01 22:51:34.445  1660  2298 I A       : Unsubscribed to apa or classic variant change.
+9950-12-01 22:51:34.449  1660  3105 I A       : [Memory] eligibility: StashEligibility{4}
+9951-12-01 22:51:34.450  1628  2568 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+9952-12-01 22:51:34.451  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+9953-12-01 22:51:34.452  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+9954-12-01 22:51:34.453   832   832 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+9955-12-01 22:51:34.454   519   519 D BatterySaverPolicy: accessibility changed to true, updating policy.
+9956-12-01 22:51:34.454   519   590 D SafetySourceDataValidator: No cert check requested for package com.google.android.permissioncontroller
+9957-12-01 22:51:34.454  1628  1928 I AiAiEcho: Predicting[0]: 
+9958-12-01 22:51:34.454  1628  1928 I AiAiEcho: EchoTargets: 
+9959-12-01 22:51:34.454  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+9960-12-01 22:51:34.454  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+9961-12-01 22:51:34.454  1628  1928 I AiAiEcho: Predicting[0]: 
+9962-12-01 22:51:34.454  1628  1928 I AiAiEcho: EchoTargets: 
+9963-12-01 22:51:34.454  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+9964-12-01 22:51:34.454  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+9965-12-01 22:51:34.455  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+9966-12-01 22:51:34.455  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+--
+10551:12-01 22:51:35.544  6028  6028 D AndroidRuntime: Shutting down VM
+10552-12-01 22:51:35.551  1628  1928 I AiAiEcho: Predicting[0]: 
+10553-12-01 22:51:35.554  1628  1928 I AiAiEcho: EchoTargets: 
+10554-12-01 22:51:35.554  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+10555-12-01 22:51:35.554  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+10556-12-01 22:51:35.555  1628  1928 I AiAiEcho: Predicting[0]: 
+10557-12-01 22:51:35.555  1628  1928 I AiAiEcho: EchoTargets: 
+10558-12-01 22:51:35.555  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+10559-12-01 22:51:35.555  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.NetworkProviderSimsCategoryController
+10560-12-01 22:51:35.555  1045  1071 W PrefCtrlListHelper: Cannot instantiate controller from reflection: com.android.settings.network.NetworkProviderSimsCategoryController
+10561-12-01 22:51:35.555  1045  1071 W libc    : Access denied finding property "ro.vendor.aware_available"
+10562-12-01 22:51:35.555  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.DaltonizerPreferenceController
+10563-12-01 22:51:35.555  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.ColorInversionPreferenceController
+10564-12-01 22:51:35.555  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.DarkUIPreferenceController
+10565-12-01 22:51:35.555  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.DisableAnimationsPreferenceController
+10566-12-01 22:51:35.555  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.LargePointerIconPreferenceController
+10567-12-01 22:51:35.556  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+10568-12-01 22:51:35.556  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+10569-12-01 22:51:35.556  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+10570-12-01 22:51:35.556   832   832 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+10571-12-01 22:51:35.557  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.reversecharging.ReverseChargingSwitchPreferenceController
+10572-12-01 22:51:35.557  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.reversecharging.ReverseChargingTopIntroController
+10573-12-01 22:51:35.557  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.reversecharging.ReverseChargingSeekBarController
+10574-12-01 22:51:35.557  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.reversecharging.ReverseChargingAutoTurnOnSwitchPreferenceController
+10575-12-01 22:51:35.557  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AvailableHearingDevicePreferenceController
+10576-12-01 22:51:35.557  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.AddDevicePreferenceController
+10577-12-01 22:51:35.557  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.SavedHearingDevicePreferenceController
+10578-12-01 22:51:35.557  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.HearingAidAudioRoutingPreferenceController
+10579-12-01 22:51:35.557  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.HearingAidCompatibilityPreferenceController
+10580-12-01 22:51:35.557  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.HearingDeviceFooterPreferenceController
+10581-12-01 22:51:35.558  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.AutoBrightnessPreferenceController
+10582-12-01 22:51:35.558  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.screenlock.LockScreenPreferenceController
+10583-12-01 22:51:35.558  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ScreenTimeoutPreferenceController
+10584-12-01 22:51:35.558  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.DarkUIPreferenceController
+10585-12-01 22:51:35.558  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ScreenSaverPreferenceController
+10586-12-01 22:51:35.558  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.TextReadingFragmentForDisplaySettingsController
+10587-12-01 22:51:35.558  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.SystemNavigationPreferenceController
+10588-12-01 22:51:35.558  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.DisplayWhiteBalancePreferenceController
+10589-12-01 22:51:35.558  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.NightDisplayPreferenceController
+10590-12-01 22:51:35.558  1045  1058 D CustomizableLockScreenUtils: is_custom_lock_screen_quick_affordances_feature_enabled=1
+10591-12-01 22:51:35.559  1045  1071 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ColorModePreferenceController
+--
+24325:12-01 22:51:56.826  6434  6434 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+24326:12-01 22:51:56.840  6434  6434 I AndroidRuntime: Using default boot image
+24327:12-01 22:51:56.840  6434  6434 I AndroidRuntime: Leaving lock profiling enabled
+24328-12-01 22:51:56.844  6434  6434 I app_process: Core platform API reporting enabled, enforcing=false
+24329-12-01 22:51:56.845  6434  6434 I app_process: Using CollectorTypeCC GC.
+24330-12-01 22:51:56.942  6434  6434 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+24331-12-01 22:51:56.952  6434  6434 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+24332-12-01 22:51:56.952  6434  6434 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+24333-12-01 22:51:56.960  6434  6434 W app_process: Unexpected CPU variant for x86: x86_64.
+24334-12-01 22:51:56.960  6434  6434 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+24335-12-01 22:51:56.962  6434  6434 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+24336-12-01 22:51:56.963  6434  6434 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+24337-12-01 22:51:56.977  6434  6434 W libc    : Access denied finding property "ro.product.name_for_attestation"
+24338-12-01 22:51:56.977  6434  6434 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+24339-12-01 22:51:56.977  6434  6434 W libc    : Access denied finding property "ro.product.model_for_attestation"
+24340:12-01 22:51:56.978  6434  6434 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+24341-12-01 22:51:56.975  6434  6434 W main    : type=1400 audit(0.0:61): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+24342-12-01 22:51:56.980  6434  6434 D UiAutomationConnection: Created on user UserHandle{0}
+24343-12-01 22:51:56.980  6434  6434 I UiAutomation: Initialized for user 0 on display 0
+24344-12-01 22:51:56.980  6434  6434 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+24345-12-01 22:51:56.981   519  2797 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+24346-12-01 22:51:56.981   519  2797 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+24347-12-01 22:51:56.975  6434  6434 W main    : type=1400 audit(0.0:62): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+24348-12-01 22:51:56.983   519  2797 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+24349-12-01 22:51:56.984  1628  1675 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+24350-12-01 22:51:56.975  6434  6434 W main    : type=1400 audit(0.0:63): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+24351-12-01 22:51:56.985  1628  1928 I AiAiEcho: Predicting[0]: 
+24352-12-01 22:51:56.985  1628  1928 I AiAiEcho: EchoTargets: 
+24353-12-01 22:51:56.985  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+24354-12-01 22:51:56.985   519   519 D BatterySaverPolicy: accessibility changed to true, updating policy.
+24355-12-01 22:51:56.985  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+24356-12-01 22:51:56.987  6434  6451 V UiAutomation: Init UiAutomation@3cb5983[id=4, displayId=0, flags=0]
+24357-12-01 22:51:56.987  1628  1928 I AiAiEcho: Predicting[0]: 
+24358-12-01 22:51:56.987  1628  1928 I AiAiEcho: EchoTargets: 
+24359-12-01 22:51:56.987  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+24360-12-01 22:51:56.987  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+24361-12-01 22:51:56.988  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+24362-12-01 22:51:56.988  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+24363-12-01 22:51:56.988   519  1072 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+24364-12-01 22:51:56.989   832   832 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+24365-12-01 22:51:56.990  1732  2437 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+24366-12-01 22:51:56.991  1628  1675 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+24367-12-01 22:51:56.991  1628  1928 I AiAiEcho: Predicting[0]: 
+24368-12-01 22:51:56.991  1628  1928 I AiAiEcho: EchoTargets: 
+24369-12-01 22:51:56.991  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+24370-12-01 22:51:56.991  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+24371-12-01 22:51:56.991  1628  1928 I AiAiEcho: Predicting[0]: 
+24372-12-01 22:51:56.991  1628  1928 I AiAiEcho: EchoTargets: 
+24373-12-01 22:51:56.991  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+24374-12-01 22:51:56.991  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+24375-12-01 22:51:56.991  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+24376-12-01 22:51:56.991  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+24377-12-01 22:51:56.991   832   832 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+24378-12-01 22:51:56.991  1732  2437 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+24379-12-01 22:51:56.993   519  2331 D SafetySourceDataValidator: No cert check requested for package com.google.android.permissioncontroller
+24380-12-01 22:51:56.993  1660  4943 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+--
+24428:12-01 22:51:58.021  6434  6434 D AndroidRuntime: Shutting down VM
+24429-12-01 22:51:58.022  1660  3105 I A       : Initializing all components
+24430-12-01 22:51:58.022  1660  2298 I A       : onIsEnabledChanged, isEnabled: false
+24431-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24432-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24433-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24434-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24435-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24436-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24437-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24438-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24439-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24440-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24441-12-01 22:51:58.022  1660  2298 I A       : onOpaVisibilityChanged: false
+24442-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24443-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24444-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24445-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24446-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24447-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24448-12-01 22:51:58.022  1660  2298 I A       : Setting session to type: NO_SESSION
+24449-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24450-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24451-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24452-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24453-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24454-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24455-12-01 22:51:58.022  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24456-12-01 22:51:58.023  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24457-12-01 22:51:58.023  1660  2298 I A       : setNavBarVisible: GestureNavBarVisible{navbarVisible=true}
+24458-12-01 22:51:58.023  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24459-12-01 22:51:58.023  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24460-12-01 22:51:58.023  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24461-12-01 22:51:58.023  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24462-12-01 22:51:58.023  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24463-12-01 22:51:58.023  1660  2298 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24464-12-01 22:51:58.023  1660  2298 I A       : onDisabled. Registered: false
+24465-12-01 22:51:58.024   832   832 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+24466-12-01 22:51:58.025  1660  2298 I A       : State changed: IDLE => IDLE by NGA_STATE_CHANGED and N/A with Optional.empty
+24467-12-01 22:51:58.025  1660  2298 I A       : Recognizer choice: (recognizer_type: 1, recognizer_mode: 1, choice_reason: 4)
+24468-12-01 22:51:58.027  1660  3105 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+--
+24665:12-01 22:52:02.062  6472  6472 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+24666:12-01 22:52:02.065  6472  6472 I AndroidRuntime: Using default boot image
+24667:12-01 22:52:02.065  6472  6472 I AndroidRuntime: Leaving lock profiling enabled
+24668-12-01 22:52:02.067  6472  6472 I app_process: Core platform API reporting enabled, enforcing=false
+24669-12-01 22:52:02.067  6472  6472 I app_process: Using CollectorTypeCC GC.
+24670-12-01 22:52:02.110  6472  6472 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+24671-12-01 22:52:02.117  6472  6472 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+24672-12-01 22:52:02.117  6472  6472 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+24673-12-01 22:52:02.121  6472  6472 W app_process: Unexpected CPU variant for x86: x86_64.
+24674-12-01 22:52:02.121  6472  6472 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+24675-12-01 22:52:02.122  6472  6472 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+24676-12-01 22:52:02.122  6472  6472 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+24677-12-01 22:52:02.131  6472  6472 W libc    : Access denied finding property "ro.product.name_for_attestation"
+24678-12-01 22:52:02.131  6472  6472 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+24679-12-01 22:52:02.132  6472  6472 W libc    : Access denied finding property "ro.product.model_for_attestation"
+24680:12-01 22:52:02.132  6472  6472 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+24681-12-01 22:52:02.134  6472  6472 D UiAutomationConnection: Created on user UserHandle{0}
+24682-12-01 22:52:02.134  6472  6472 I UiAutomation: Initialized for user 0 on display 0
+24683-12-01 22:52:02.134  6472  6472 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+24684-12-01 22:52:02.127  6472  6472 W main    : type=1400 audit(0.0:64): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+24685-12-01 22:52:02.135   519  2798 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+24686-12-01 22:52:02.135   519  2798 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+24687-12-01 22:52:02.137   519  2798 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+24688-12-01 22:52:02.137  1628  1675 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+24689-12-01 22:52:02.138  1628  1928 I AiAiEcho: Predicting[0]: 
+24690-12-01 22:52:02.138  1628  1928 I AiAiEcho: EchoTargets: 
+24691-12-01 22:52:02.138  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+24692-12-01 22:52:02.138  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+24693-12-01 22:52:02.138  1628  1928 I AiAiEcho: Predicting[0]: 
+24694-12-01 22:52:02.138  1628  1928 I AiAiEcho: EchoTargets: 
+24695-12-01 22:52:02.138  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+24696-12-01 22:52:02.138  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+24697-12-01 22:52:02.138  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+24698-12-01 22:52:02.139   832   832 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+24699-12-01 22:52:02.139  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+24700-12-01 22:52:02.131  6472  6472 W main    : type=1400 audit(0.0:65): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+24701-12-01 22:52:02.141  6472  6486 V UiAutomation: Init UiAutomation@39af7f9[id=5, displayId=0, flags=0]
+24702-12-01 22:52:02.141   519   519 D BatterySaverPolicy: accessibility changed to true, updating policy.
+24703-12-01 22:52:02.131  6472  6472 W main    : type=1400 audit(0.0:66): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+24704-12-01 22:52:02.143  1732  2437 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+24705-12-01 22:52:02.143  1732  2437 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+24706-12-01 22:52:02.146   519  1722 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+24707-12-01 22:52:02.147  1660  3105 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+24708-12-01 22:52:02.147  1660  3105 I A       : [Memory] eligibility: StashEligibility{4}
+24709-12-01 22:52:02.147  1628  1675 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+24710-12-01 22:52:02.148  1660  2298 I A       : Unsubscribed to apa or classic variant change.
+24711-12-01 22:52:02.150  1628  1928 I AiAiEcho: Predicting[0]: 
+24712-12-01 22:52:02.150  1628  1928 I AiAiEcho: EchoTargets: 
+24713-12-01 22:52:02.150  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+24714-12-01 22:52:02.150  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+24715-12-01 22:52:02.150  1628  1928 I AiAiEcho: Predicting[0]: 
+24716-12-01 22:52:02.150  1628  1928 I AiAiEcho: EchoTargets: 
+24717-12-01 22:52:02.150  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+24718-12-01 22:52:02.150  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+24719-12-01 22:52:02.151  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+24720-12-01 22:52:02.151   519  1722 D SafetySourceDataValidator: No cert check requested for package com.google.android.permissioncontroller
+--
+24768:12-01 22:52:03.173  6472  6472 D AndroidRuntime: Shutting down VM
+24769-12-01 22:52:03.174   832   832 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+24770-12-01 22:52:03.176  1660  3105 I A       : Initializing all components
+24771-12-01 22:52:03.177  1660  3105 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+24772-12-01 22:52:03.177  1660  3105 I A       : [Memory] eligibility: StashEligibility{6}
+24773-12-01 22:52:03.177  1660  2293 I A       : onIsEnabledChanged, isEnabled: false
+24774-12-01 22:52:03.177  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24775-12-01 22:52:03.177  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24776-12-01 22:52:03.177  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24777-12-01 22:52:03.177  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24778-12-01 22:52:03.178  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24779-12-01 22:52:03.178  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24780-12-01 22:52:03.178  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24781-12-01 22:52:03.178  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24782-12-01 22:52:03.178  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24783-12-01 22:52:03.178  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24784-12-01 22:52:03.178  1660  2293 I A       : onOpaVisibilityChanged: false
+24785-12-01 22:52:03.178  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24786-12-01 22:52:03.178  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24787-12-01 22:52:03.178  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24788-12-01 22:52:03.178  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24789-12-01 22:52:03.178  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24790-12-01 22:52:03.178  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24791-12-01 22:52:03.178  1660  2298 I A       : on opa visibility changed false
+24792-12-01 22:52:03.180  1660  2298 I A       : on opa visibility changed false
+24793-12-01 22:52:03.180  1660  2293 I A       : Setting session to type: NO_SESSION
+24794-12-01 22:52:03.180  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24795-12-01 22:52:03.180  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24796-12-01 22:52:03.180  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24797-12-01 22:52:03.180  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24798-12-01 22:52:03.180  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24799-12-01 22:52:03.180  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24800-12-01 22:52:03.180  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24801-12-01 22:52:03.180  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24802-12-01 22:52:03.180  1660  2293 I A       : setNavBarVisible: GestureNavBarVisible{navbarVisible=true}
+24803-12-01 22:52:03.180  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24804-12-01 22:52:03.180  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24805-12-01 22:52:03.180  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24806-12-01 22:52:03.180  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24807-12-01 22:52:03.180  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+24808-12-01 22:52:03.180  1660  2293 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+--
+24925:12-01 22:52:08.229  6506  6506 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+24926:12-01 22:52:08.233  6506  6506 I AndroidRuntime: Using default boot image
+24927:12-01 22:52:08.233  6506  6506 I AndroidRuntime: Leaving lock profiling enabled
+24928-12-01 22:52:08.234  6506  6506 I app_process: Core platform API reporting enabled, enforcing=false
+24929-12-01 22:52:08.234  6506  6506 I app_process: Using CollectorTypeCC GC.
+24930-12-01 22:52:08.280  6506  6506 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+24931-12-01 22:52:08.288  6506  6506 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+24932-12-01 22:52:08.288  6506  6506 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+24933-12-01 22:52:08.292  6506  6506 W app_process: Unexpected CPU variant for x86: x86_64.
+24934-12-01 22:52:08.292  6506  6506 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+24935-12-01 22:52:08.293  6506  6506 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+24936-12-01 22:52:08.294  6506  6506 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+24937-12-01 22:52:08.304  6506  6506 W libc    : Access denied finding property "ro.product.name_for_attestation"
+24938-12-01 22:52:08.304  6506  6506 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+24939-12-01 22:52:08.304  6506  6506 W libc    : Access denied finding property "ro.product.model_for_attestation"
+24940:12-01 22:52:08.305  6506  6506 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+24941-12-01 22:52:08.308  6506  6506 D UiAutomationConnection: Created on user UserHandle{0}
+24942-12-01 22:52:08.308  6506  6506 I UiAutomation: Initialized for user 0 on display 0
+24943-12-01 22:52:08.308  6506  6506 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+24944-12-01 22:52:08.303  6506  6506 W main    : type=1400 audit(0.0:67): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+24945-12-01 22:52:08.310   519   814 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+24946-12-01 22:52:08.310   519   814 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+24947-12-01 22:52:08.312   519   814 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+24948-12-01 22:52:08.303  6506  6506 W main    : type=1400 audit(0.0:68): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+24949-12-01 22:52:08.316  1628  4080 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+24950-12-01 22:52:08.317  1628  1928 I AiAiEcho: Predicting[0]: 
+24951-12-01 22:52:08.317  1628  1928 I AiAiEcho: EchoTargets: 
+24952-12-01 22:52:08.317  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+24953-12-01 22:52:08.317  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+24954-12-01 22:52:08.317  1628  1928 I AiAiEcho: Predicting[0]: 
+24955-12-01 22:52:08.318  1628  1928 I AiAiEcho: EchoTargets: 
+24956-12-01 22:52:08.318  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+24957-12-01 22:52:08.318  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+24958-12-01 22:52:08.318  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+24959-12-01 22:52:08.318  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+24960-12-01 22:52:08.319   832   832 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+24961-12-01 22:52:08.303  6506  6506 W main    : type=1400 audit(0.0:69): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+24962-12-01 22:52:08.320  6506  6519 V UiAutomation: Init UiAutomation@36a966f[id=6, displayId=0, flags=0]
+24963-12-01 22:52:08.323   519  1722 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+24964-12-01 22:52:08.324  1732  2437 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+24965-12-01 22:52:08.324  1732  2437 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+24966-12-01 22:52:08.326  1660  4622 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+24967-12-01 22:52:08.326  1660  2298 I A       : Unsubscribed to apa or classic variant change.
+24968-12-01 22:52:08.326  1660  4622 I A       : [Memory] eligibility: StashEligibility{4}
+24969-12-01 22:52:08.327  1628  1675 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+24970-12-01 22:52:08.328  1628  1928 I AiAiEcho: Predicting[0]: 
+24971-12-01 22:52:08.328  1628  1928 I AiAiEcho: EchoTargets: 
+24972-12-01 22:52:08.328  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+24973-12-01 22:52:08.333  5331  5365 D EGL_emulation: app_time_stats: avg=302.98ms min=16.81ms max=517.79ms count=5
+24974-12-01 22:52:08.333   519   519 D BatterySaverPolicy: accessibility changed to true, updating policy.
+24975-12-01 22:52:08.334   519  2798 D SafetySourceDataValidator: No cert check requested for package com.google.android.permissioncontroller
+24976-12-01 22:52:08.335  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+24977-12-01 22:52:08.335  1628  1928 I AiAiEcho: Predicting[0]: 
+24978-12-01 22:52:08.336  1628  1928 I AiAiEcho: EchoTargets: 
+24979-12-01 22:52:08.336  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+24980-12-01 22:52:08.336  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+--
+25195:12-01 22:52:09.365  6506  6506 D AndroidRuntime: Shutting down VM
+25196-12-01 22:52:09.365  1660  2298 I A       : Initialize
+25197-12-01 22:52:09.366  1660  2298 I A       : stopListening(NGA_PAUSED_UNKNOWN_REASON, NGA_CREATE), idleOverride=NOT_LISTENING
+25198-12-01 22:52:09.366  1660  2298 I A       : on opa visibility changed false
+25199-12-01 22:52:09.366  1660  2298 I A       : on opa visibility changed false
+25200-12-01 22:52:09.367  1660  2293 I A       : State changed: IDLE => IDLE by NGA_STATE_CHANGED and N/A with Optional.empty
+25201-12-01 22:52:09.367  1660  2293 I A       : Recognizer choice: (recognizer_type: 1, recognizer_mode: 1, choice_reason: 4)
+25202-12-01 22:52:09.368  1660  2293 I A       : onActiveStateChangeEvent: IDLE => IDLE
+25203-12-01 22:52:09.368  1660  2293 I A       : #onActiveStateChangeEvent, newState: IDLE, previousState: IDLE.
+25204-12-01 22:52:09.369  1660  2293 I NgaEntryPointEventSendr: setupConnection
+25205-12-01 22:52:09.371  1660  2293 I NgaEntryPointEventSendr: State changed: Disconnected => Connecting
+25206-12-01 22:52:09.372  1732  1732 I A       : Creating pss binder().
+25207-12-01 22:52:09.373  1660  2298 I NgaEntryPointEventSendr: onServiceConnected
+25208-12-01 22:52:09.374  1732  3428 I A       : Calling beginBinderSession().
+25209-12-01 22:52:09.374  1732  3428 I A       : beginBinderSession(): calling binder
+25210-12-01 22:52:09.374  1660  2298 I NgaEntryPointEventSendr: State changed: Connecting => Ready
+25211-12-01 22:52:09.376   519  1072 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+25212-12-01 22:52:09.386  1732  2554 W A       : UiCallbackStub-onGenericEvent[ServiceEvent = 60] task was not run. Callback from Service received after client was disposed.
+25213-12-01 22:52:09.386  1732  2595 I PBSessionCacheImpl: Deleted sessionId[7619212722657503] from persistence.
+25214-12-01 22:52:09.388  1732  2554 W SearchServiceCore: Abort, client detached.
+25215-12-01 22:52:09.388  1732  2554 W SearchServiceCore: Abort, client detached.
+25216-12-01 22:52:09.388  1732  2554 W SearchServiceCore: Abort, client detached.
+25217-12-01 22:52:09.388  1732  2554 W SearchServiceCore: Abort, client detached.
+25218-12-01 22:52:09.389  1732  2554 W SearchServiceCore: Abort, client detached.
+25219-12-01 22:52:09.389  1732  2554 W SearchServiceCore: Abort, client detached.
+25220-12-01 22:52:09.389  1732  2554 W SearchServiceCore: Abort, client detached.
+25221-12-01 22:52:09.390  1660  2293 I NgaEntryPointEventSendr: State changed: Ready => Disconnected (onOpaDisconnected)
+25222-12-01 22:52:09.390  1660  2298 I A       : Successfully initialized all components
+25223-12-01 22:52:09.522  1628  2026 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+25224-12-01 22:52:09.523  1628  2026 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+25225-12-01 22:52:09.526  1628  2026 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+25226-12-01 22:52:09.527  1628  2026 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+25227-12-01 22:52:09.528   832   899 E MediaDataManager: Unable to load bitmap
+25228-12-01 22:52:09.528   832   899 E MediaDataManager: java.io.FileNotFoundException: /data/user/0/fr.xennoc.mamusique/files/artwork/291c600a3089710997d117f3c21d9934356675b2.jpg: open failed: EACCES (Permission denied)
+25229-12-01 22:52:09.528   832   899 E MediaDataManager: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+25230-12-01 22:52:09.528   832   899 E MediaDataManager: 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+25231-12-01 22:52:09.528   832   899 E MediaDataManager: 	at java.io.FileInputStream.<init>(FileInputStream.java:115)
+25232-12-01 22:52:09.528   832   899 E MediaDataManager: 	at android.content.ContentResolver.openInputStream(ContentResolver.java:1526)
+25233-12-01 22:52:09.528   832   899 E MediaDataManager: 	at android.graphics.ImageDecoder$ContentResolverSource.createImageDecoder(ImageDecoder.java:295)
+25234-12-01 22:52:09.528   832   899 E MediaDataManager: 	at android.graphics.ImageDecoder.decodeBitmapImpl(ImageDecoder.java:1981)
+25235-12-01 22:52:09.528   832   899 E MediaDataManager: 	at android.graphics.ImageDecoder.decodeBitmap(ImageDecoder.java:1973)
+--
+25445:12-01 22:52:12.443  6542  6542 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+25446:12-01 22:52:12.447  6542  6542 I AndroidRuntime: Using default boot image
+25447:12-01 22:52:12.447  6542  6542 I AndroidRuntime: Leaving lock profiling enabled
+25448-12-01 22:52:12.448  6542  6542 I app_process: Core platform API reporting enabled, enforcing=false
+25449-12-01 22:52:12.448  6542  6542 I app_process: Using CollectorTypeCC GC.
+25450-12-01 22:52:12.494  6542  6542 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+25451-12-01 22:52:12.501  6542  6542 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+25452-12-01 22:52:12.501  6542  6542 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+25453-12-01 22:52:12.505  6542  6542 W app_process: Unexpected CPU variant for x86: x86_64.
+25454-12-01 22:52:12.505  6542  6542 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+25455-12-01 22:52:12.507  6542  6542 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+25456-12-01 22:52:12.507  6542  6542 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+25457-12-01 22:52:12.517  6542  6542 W libc    : Access denied finding property "ro.product.name_for_attestation"
+25458-12-01 22:52:12.517  6542  6542 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+25459-12-01 22:52:12.517  6542  6542 W libc    : Access denied finding property "ro.product.model_for_attestation"
+25460:12-01 22:52:12.518  6542  6542 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+25461-12-01 22:52:12.520  6542  6542 D UiAutomationConnection: Created on user UserHandle{0}
+25462-12-01 22:52:12.520  6542  6542 I UiAutomation: Initialized for user 0 on display 0
+25463-12-01 22:52:12.521  6542  6542 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+25464-12-01 22:52:12.515  6542  6542 W main    : type=1400 audit(0.0:70): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+25465-12-01 22:52:12.522   519  1722 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+25466-12-01 22:52:12.522   519  1722 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+25467-12-01 22:52:12.515  6542  6542 W main    : type=1400 audit(0.0:71): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+25468-12-01 22:52:12.528   519  1722 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+25469-12-01 22:52:12.529  6542  6556 V UiAutomation: Init UiAutomation@df50013[id=7, displayId=0, flags=0]
+25470-12-01 22:52:12.515  6542  6542 W main    : type=1400 audit(0.0:72): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+25471-12-01 22:52:12.530  1628  4080 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+25472-12-01 22:52:12.531  1628  1928 I AiAiEcho: Predicting[0]: 
+25473-12-01 22:52:12.531  1628  1928 I AiAiEcho: EchoTargets: 
+25474-12-01 22:52:12.531  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+25475-12-01 22:52:12.531  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+25476-12-01 22:52:12.531  1628  1928 I AiAiEcho: Predicting[0]: 
+25477-12-01 22:52:12.531  1628  1928 I AiAiEcho: EchoTargets: 
+25478-12-01 22:52:12.531  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+25479-12-01 22:52:12.531  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+25480-12-01 22:52:12.531  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+25481-12-01 22:52:12.531  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+25482-12-01 22:52:12.532   519   519 D BatterySaverPolicy: accessibility changed to true, updating policy.
+25483-12-01 22:52:12.536  1628  1675 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+25484-12-01 22:52:12.536  1628  1928 I AiAiEcho: Predicting[0]: 
+25485-12-01 22:52:12.536  1628  1928 I AiAiEcho: EchoTargets: 
+25486-12-01 22:52:12.536  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+25487-12-01 22:52:12.536   519  1722 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+25488-12-01 22:52:12.537  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+25489-12-01 22:52:12.537  1628  1928 I AiAiEcho: Predicting[0]: 
+25490-12-01 22:52:12.537  1628  1928 I AiAiEcho: EchoTargets: 
+25491-12-01 22:52:12.537  1628  1928 I AiAiEcho: Filtered by AiAi flag check: 
+25492-12-01 22:52:12.537   832   832 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+25493-12-01 22:52:12.538  1628  1928 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+25494-12-01 22:52:12.539   519  2798 D SafetySourceDataValidator: No cert check requested for package com.google.android.permissioncontroller
+25495-12-01 22:52:12.539  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+25496-12-01 22:52:12.539   832   832 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+25497-12-01 22:52:12.539  1628  1928 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+25498-12-01 22:52:12.539  1732  2437 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+25499-12-01 22:52:12.539  1732  2437 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+25500-12-01 22:52:12.541  1660  4622 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+--
+25571:12-01 22:52:13.576  6542  6542 D AndroidRuntime: Shutting down VM
+25572-12-01 22:52:13.578  1660  2293 I A       : Initialize
+25573-12-01 22:52:13.579  1660  2293 I NgaEntryPointEventSendr: setupConnection
+25574-12-01 22:52:13.581  1732  1732 I A       : Creating pss binder().
+25575-12-01 22:52:13.583   832   832 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+25576-12-01 22:52:13.584  1660  2298 I A       : stopListening(NGA_PAUSED_UNKNOWN_REASON, NGA_CREATE), idleOverride=NOT_LISTENING
+25577-12-01 22:52:13.585  1660  2293 I NgaEntryPointEventSendr: State changed: Disconnected => Connecting
+25578-12-01 22:52:13.585  1660  2293 I NgaEntryPointEventSendr: onServiceConnected
+25579-12-01 22:52:13.585  1732  3120 I A       : Calling beginBinderSession().
+25580-12-01 22:52:13.585  1732  3120 I A       : beginBinderSession(): calling binder
+25581-12-01 22:52:13.586  1660  2293 I NgaEntryPointEventSendr: State changed: Connecting => Ready
+25582-12-01 22:52:13.590  1660  2298 I A       : Successfully initialized all components
+25583-12-01 22:52:13.590   519  1722 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+25584-12-01 22:52:13.591  1660  1660 V ClearcutMetricXmitter: Transmission is done.
+25585-12-01 22:52:13.596  1732  2554 W A       : UiCallbackStub-onGenericEvent[ServiceEvent = 60] task was not run. Callback from Service received after client was disposed.
+25586-12-01 22:52:13.597  1732  2554 W SearchServiceCore: Abort, client detached.
+25587-12-01 22:52:13.597  1732  2554 W SearchServiceCore: Abort, client detached.
+25588-12-01 22:52:13.597  1732  2554 W SearchServiceCore: Abort, client detached.
+25589-12-01 22:52:13.597  1732  2554 W SearchServiceCore: Abort, client detached.
+25590-12-01 22:52:13.597  1732  2595 I PBSessionCacheImpl: Deleted sessionId[7619212722657506] from persistence.
+25591-12-01 22:52:13.597  1732  2554 W SearchServiceCore: Abort, client detached.
+25592-12-01 22:52:13.597  1732  2554 W SearchServiceCore: Abort, client detached.
+25593-12-01 22:52:13.598  1732  2554 W SearchServiceCore: Abort, client detached.
+25594-12-01 22:52:13.598  1660  2293 I NgaEntryPointEventSendr: State changed: Ready => Disconnected (onOpaDisconnected)
+25595-12-01 22:52:14.112  5331  6522 D BufferPoolAccessor2.0: bufferpool2 0x701da83aaee8 : 5(40960 size) total buffers - 1(8192 size) used buffers - 204/209 (recycle/alloc) - 5/414 (fetch/transfer)
+25596-12-01 22:52:14.113   472  6523 D BufferPoolAccessor2.0: bufferpool2 0x7712f4757538 : 4(9216 size) total buffers - 1(2304 size) used buffers - 204/208 (recycle/alloc) - 4/207 (fetch/transfer)
+25597-12-01 22:52:14.178   519  1722 D OomAdjuster: Not killing cached processes
+25598-12-01 22:52:14.364  1015  1015 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): fr.xennoc.mamusique : PlaybackState {state=PLAYING(3), position=5061, buffered position=40045, speed=1.0, updated=144589, actions=7340031, custom actions=[], active item id=1, error=null}
+25599-12-01 22:52:14.365  1015  1015 D AudioMediaPlayerWrapper: fr.xennoc.mamusique Only Title and Artist info sync for metadata
+25600-12-01 22:52:14.366  1015  1015 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for fr.xennoc.mamusique
+25601-12-01 22:52:14.366  1015  1015 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PLAYING(3), position=5065, buffered position=40045, speed=1.0, updated=144593, actions=7340031, custom actions=[], active item id=1, error=null}
+25602-12-01 22:52:14.366  1015  1015 D MediaControlGattService: updatePlayerState: playbackState= PLAYING
+25603-12-01 22:52:14.366  1015  1015 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+25604-12-01 22:52:14.366  1015  1015 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+25605-12-01 22:52:14.366  1015  1015 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+25606-12-01 22:52:14.366  1015  1015 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+25607-12-01 22:52:14.366  1015  1015 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+25608-12-01 22:52:14.366  1015  1015 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+25609-12-01 22:52:14.367  1015  1015 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+25610-12-01 22:52:14.367  1015  1015 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+25611-12-01 22:52:14.367  1015  1015 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true

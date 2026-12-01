@@ -1,0 +1,130 @@
++ ffmpeg -loglevel error -f lavfi -i color=c=0x8844cc:s=600x600 -frames:v 1 tmpmusic/cover.png
++ ffmpeg -loglevel error -f lavfi -i sine=frequency=440:duration=40 -i tmpmusic/cover.png -map 0:a -map 1:v -c:a flac -c:v png -disposition:v attached_pic -metadata 'title=Chanson test' -metadata 'artist=Artiste Test' -metadata 'album=Album Test' -metadata track=1 tmpmusic/01.flac
++ ffmpeg -loglevel error -f lavfi -i sine=frequency=660:duration=40 -c:a flac -metadata 'title=One More Time' -metadata 'artist=Daft Punk' -metadata album=Discovery -metadata track=1 tmpmusic/dp.flac
++ ffmpeg -loglevel error -f lavfi -i sine=frequency=550:duration=40 -c:a libmp3lame -b:a 192k -metadata title=Formidable -metadata artist=Stromae -metadata 'album=Racine carrée' -metadata track=3 tmpmusic/st.mp3
++ adb shell mkdir -p /sdcard/Music/MaMusique/Test /sdcard/Music/MaMusique/Daft
++ adb push tmpmusic/01.flac /sdcard/Music/MaMusique/Test/
+tmpmusic/01.flac: 1 file pushed, 0 skipped. 13.3 MB/s (490940 bytes in 0.035s)
++ adb push tmpmusic/dp.flac /sdcard/Music/MaMusique/Daft/
+tmpmusic/dp.flac: 1 file pushed, 0 skipped. 261.1 MB/s (502587 bytes in 0.002s)
++ adb push tmpmusic/st.mp3 /sdcard/Music/MaMusique/
+tmpmusic/st.mp3: 1 file pushed, 0 skipped. 808.0 MB/s (961847 bytes in 0.001s)
++ adb shell ls -laR /sdcard/Music
++ for f in Test/01.flac Daft/dp.flac st.mp3
++ adb shell am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d file:///sdcard/Music/MaMusique/Test/01.flac
++ for f in Test/01.flac Daft/dp.flac st.mp3
++ adb shell am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d file:///sdcard/Music/MaMusique/Daft/dp.flac
++ for f in Test/01.flac Daft/dp.flac st.mp3
++ adb shell am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d file:///sdcard/Music/MaMusique/st.mp3
++ adb shell content call --method scan_volume --uri content://media --arg external_primary
++ sleep 15
++ adb shell content query --uri content://media/external/audio/media --projection _display_name:relative_path
++ adb install -r MaMusique.apk
++ adb shell pm grant fr.xennoc.mamusique android.permission.READ_MEDIA_AUDIO
++ adb shell pm grant fr.xennoc.mamusique android.permission.POST_NOTIFICATIONS
++ adb logcat -c
++ adb shell am start -W -n fr.xennoc.mamusique/.MainActivity
++ sleep 12
++ shot 01-titres
++ adb exec-out screencap -p
++ tap text Actualiser
++ adb shell uiautomator dump /sdcard/ui.xml
++ adb pull /sdcard/ui.xml test-out/ui.xml
+/sdcard/ui.xml: 1 file pulled, 0 skipped. 0.4 MB/s (19924 bytes in 0.045s)
++ local pos
+++ python3 .github/scripts/find.py test-out/ui.xml text Actualiser
++ pos=
++ echo 'introuvable: text=Actualiser'
++ return 1
++ tap text Lecture
++ adb shell uiautomator dump /sdcard/ui.xml
++ adb pull /sdcard/ui.xml test-out/ui.xml
+/sdcard/ui.xml: 1 file pulled, 0 skipped. 19.5 MB/s (19924 bytes in 0.001s)
++ local pos
+++ python3 .github/scripts/find.py test-out/ui.xml text Lecture
++ pos='98 156'
++ echo 'tap text=Lecture -> 98 156'
++ adb shell input tap 98 156
++ sleep 5
++ shot 02-lecture
++ adb exec-out screencap -p
++ adb shell dumpsys media_session
++ tap text Albums
++ adb shell uiautomator dump /sdcard/ui.xml
++ adb pull /sdcard/ui.xml test-out/ui.xml
+/sdcard/ui.xml: 1 file pulled, 0 skipped. 0.5 MB/s (23182 bytes in 0.044s)
++ local pos
+++ python3 .github/scripts/find.py test-out/ui.xml text Albums
++ pos='118 616'
++ echo 'tap text=Albums -> 118 616'
++ adb shell input tap 118 616
++ sleep 20
++ shot 03-albums
++ adb exec-out screencap -p
++ tap text Artistes
++ adb shell uiautomator dump /sdcard/ui.xml
++ adb pull /sdcard/ui.xml test-out/ui.xml
+/sdcard/ui.xml: 1 file pulled, 0 skipped. 21.4 MB/s (16966 bytes in 0.001s)
++ local pos
+++ python3 .github/scripts/find.py test-out/ui.xml text Artistes
++ pos='200 616'
++ echo 'tap text=Artistes -> 200 616'
++ adb shell input tap 200 616
++ sleep 3
++ shot 04-artistes
++ adb exec-out screencap -p
++ tap text 'Chanson test'
++ adb shell uiautomator dump /sdcard/ui.xml
++ adb pull /sdcard/ui.xml test-out/ui.xml
+/sdcard/ui.xml: 1 file pulled, 0 skipped. 22.1 MB/s (16986 bytes in 0.001s)
++ local pos
+++ python3 .github/scripts/find.py test-out/ui.xml text 'Chanson test'
++ pos='112 520'
++ echo 'tap text=Chanson test -> 112 520'
++ adb shell input tap 112 520
++ sleep 3
++ shot 05-lecteur
++ adb exec-out screencap -p
++ adb shell input keyevent KEYCODE_BACK
++ sleep 1
++ tap content-desc Réglages
++ adb shell uiautomator dump /sdcard/ui.xml
++ adb pull /sdcard/ui.xml test-out/ui.xml
+/sdcard/ui.xml: 1 file pulled, 0 skipped. 16.3 MB/s (16986 bytes in 0.001s)
++ local pos
+++ python3 .github/scripts/find.py test-out/ui.xml content-desc Réglages
++ pos='292 56'
++ echo 'tap content-desc=Réglages -> 292 56'
++ adb shell input tap 292 56
++ sleep 2
++ shot 06-reglages
++ adb exec-out screencap -p
++ adb shell input keyevent KEYCODE_BACK
++ tap content-desc Rechercher
++ adb shell uiautomator dump /sdcard/ui.xml
++ adb pull /sdcard/ui.xml test-out/ui.xml
+/sdcard/ui.xml: 1 file pulled, 0 skipped. 22.7 MB/s (16979 bytes in 0.001s)
++ local pos
+++ python3 .github/scripts/find.py test-out/ui.xml content-desc Rechercher
++ pos='244 56'
++ echo 'tap content-desc=Rechercher -> 244 56'
++ adb shell input tap 244 56
++ sleep 2
++ adb shell input text daft
++ sleep 2
++ shot 07-recherche
++ adb exec-out screencap -p
++ adb shell input keyevent KEYCODE_HOME
++ sleep 3
++ adb shell cmd statusbar expand-notifications
++ sleep 3
++ shot 08-notification
++ adb exec-out screencap -p
++ adb shell dumpsys media_session
++ adb shell run-as fr.xennoc.mamusique ls -la files/artwork
++ true
++ adb logcat -d
++ grep -n -E 'FATAL EXCEPTION|AndroidRuntime' -A 40 test-out/logcat.txt
++ grep -i -E 'mamusique|exoplayer|MediaSession' test-out/logcat.txt
++ tail -300
++ exit 0

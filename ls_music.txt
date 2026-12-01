@@ -1,0 +1,22 @@
+/sdcard/Music:
+total 16
+drwxrws--- 2 u0_a184 media_rw 4096 2026-12-01 22:50 .thumbnails
+drwxrws--- 4 u0_a184 media_rw 4096 2026-12-01 22:50 MaMusique
+
+/sdcard/Music/.thumbnails:
+total 8
+-rw-rw---- 1 u0_a184 media_rw 36 2026-12-01 22:50 .database_uuid
+
+/sdcard/Music/MaMusique:
+total 960
+drwxrws--- 2 u0_a184 media_rw   4096 2026-12-01 22:50 Daft
+drwxrws--- 2 u0_a184 media_rw   4096 2026-12-01 22:50 Test
+-rw-rw---- 1 u0_a184 media_rw 961847 2026-12-01 22:50 st.mp3
+
+/sdcard/Music/MaMusique/Daft:
+total 496
+-rw-rw---- 1 u0_a184 media_rw 502587 2026-12-01 22:50 dp.flac
+
+/sdcard/Music/MaMusique/Test:
+total 484
+-rw-rw---- 1 u0_a184 media_rw 490940 2026-12-01 22:50 01.flac
