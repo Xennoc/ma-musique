@@ -5,6 +5,7 @@ set -x
 OUT=test-out
 PKG=fr.xennoc.mamusique
 mkdir -p "$OUT" tmpmusic
+exec 2> "$OUT/trace.txt"
 
 shot() { adb exec-out screencap -p > "$OUT/$1.png"; }
 tap() { # tap <attribut> <valeur>
@@ -33,8 +34,12 @@ adb shell mkdir -p /sdcard/Music/MaMusique/Test /sdcard/Music/MaMusique/Daft
 adb push tmpmusic/01.flac /sdcard/Music/MaMusique/Test/
 adb push tmpmusic/dp.flac /sdcard/Music/MaMusique/Daft/
 adb push tmpmusic/st.mp3 /sdcard/Music/MaMusique/
-adb shell content call --method scan_volume --uri content://media --arg external_primary || true
-sleep 8
+adb shell ls -laR /sdcard/Music > "$OUT/ls_music.txt" 2>&1
+for f in Test/01.flac Daft/dp.flac st.mp3; do
+  adb shell am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d "file:///sdcard/Music/MaMusique/$f" > /dev/null || true
+done
+adb shell content call --method scan_volume --uri content://media --arg external_primary >> "$OUT/scan.txt" 2>&1 || true
+sleep 15
 adb shell content query --uri content://media/external/audio/media --projection _display_name:relative_path > "$OUT/mediastore.txt" || true
 
 # --- Installation et lancement ---
@@ -45,6 +50,10 @@ adb logcat -c
 adb shell am start -W -n $PKG/.MainActivity
 sleep 12
 shot 01-titres
+if tap text "Actualiser"; then
+  sleep 15
+  shot 01b-apres-actualiser
+fi
 
 tap text "Lecture"
 sleep 5
