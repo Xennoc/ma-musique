@@ -45,6 +45,12 @@ jobs:
             --notes "Télécharge **MaMusique.apk** ci-dessous depuis ton téléphone Android, puis ouvre-le pour l'installer." \
             --latest
 
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: apk
+          path: MaMusique.apk
+
       - name: Envoyer le résultat sur la branche ci
         if: always()
         run: |
@@ -57,3 +63,40 @@ jobs:
           git add -A
           git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -q -m "build ${{ github.run_number }}"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ci
+
+  test:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: apk
+      - name: Activer KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Installer ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Tester sur émulateur
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash .github/scripts/emulator-test.sh
+      - name: Envoyer les captures sur la branche ci-test
+        if: always()
+        run: |
+          mkdir -p test-out
+          echo "run=${{ github.run_number }} sha=${{ github.sha }}" > test-out/status.txt
+          cd test-out
+          rm -f ui.xml
+          git init -q -b ci-test
+          git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -q -m "test ${{ github.run_number }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ci-test
